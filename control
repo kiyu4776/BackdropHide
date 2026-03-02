@@ -1,0 +1,9 @@
+Package: com.main.kiyu4776.backdrop.hide
+Name: BackdropHide 
+Version: 0.0.2
+Architecture: iphoneos-arm64
+Description: アプリ履歴の背景と開閉アニメーションの背景ブラーを消す
+Maintainer: kiyu4776
+Author: kiyu4776
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
